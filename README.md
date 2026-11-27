@@ -68,7 +68,7 @@ I'm focusing on the intersection of Geographic Information Science (GIS), Remote
 [![Instruments](https://img.shields.io/badge/Instruments-🛠️-orange)](https://github.com/thapawan/thapawan/blob/main/Instruments.md)
 [![Judges](https://img.shields.io/badge/Judges-⚖️-purple)](https://github.com/thapawan/thapawan/blob/main/Judges.md)
 [![Licenses](https://img.shields.io/badge/Licenses-📜-teal)](https://github.com/thapawan/thapawan/blob/main/Licenses.md)
-[![Memberships](https://img.shields.io/badge/Memberships-👥-red)](https://github.com/thapawan/thapawan/blob/main/Memberships.md)
+[![Community Services](https://img.shields.io/badge/Memberships-👥-red)](https://github.com/thapawan/thapawan/blob/main/Community%20Service.md)
 [![Mentorships](https://img.shields.io/badge/Mentorships-👥-blue)](https://github.com/thapawan/thapawan/blob/main/Mentors_Mentee.md)
 [![Publications](https://img.shields.io/badge/Publications-📑-darkblue)](https://github.com/thapawan/thapawan/blob/main/Research%20Papers.md)
 [![Blogs](https://img.shields.io/badge/Blogs-📑-darkblue)](https://www.blogger.com/profile/00763349998740801159)
