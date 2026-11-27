@@ -1,10 +1,9 @@
-# 🌍 Academic Memberships & Leadership Roles
+# 🌍 Academic Involvement & Leadership Roles
 
-A curated overview of my academic, professional, and scientific society memberships, along with leadership roles across geoscience, engineering, GIS, and remote sensing communities.
+A curated overview of my academic, professional, and scientific society, along with leadership roles across geoscience, engineering, GIS, and remote sensing communities.
 
 ***
 
-## 🔹 **Professional & Scientific Memberships**
 
 ### **🌐 Geoscience & Geography Societies**
 
@@ -21,8 +20,8 @@ A curated overview of my academic, professional, and scientific society membersh
     *   *Student Member*, 2023–2026
 *   **American Association of Geographers (AAG)**
     *   *Student Member*, 2022–2024
-    *   *Developing Regions Member & Specialty Group Member*, 2022–2024
-    *   *Diversity, Equity & Inclusion (DEI) Committee Member*, 2022–2024
+    *   *Developing Regions Member & Specialty Group student Member*, 2022–2024
+    *   *Diversity, Equity & Inclusion (DEI) Committee student Member*, 2022–2024
 *   **Spatialnode**
     *   *Student Member*, 2026
 *   **OpenStreetMap & YouthMappers (OSM)**
@@ -65,7 +64,7 @@ A curated overview of my academic, professional, and scientific society membersh
 
 ## 📌 **Summary**
 
-This collection of memberships reflects my multidisciplinary engagement across:
+This collection reflects my multidisciplinary engagement across:
 
 *   🌎 Geospatial science and Surveying
 *   🛰 Remote sensing
