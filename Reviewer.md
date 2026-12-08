@@ -22,7 +22,7 @@
 | 15    | Environmental Systems Research                                                                | 6                  | Reviewer                         |
 | 16    | Academia Earth and Planetary Science                                                          | 1                  | Reviewer                         |
 | 17    | International Journal of Geoinformatics                                                       | 1                  | Reviewer                         |
-| 18    | Journal of Hydrology: Regional Studies                                                        | 1                  | Reviewer                         |
+| 18    | Journal of Hydrology: Regional Studies                                                        | 2                  | Reviewer                         |
 | 19    | International Journal of Image and Data Fusion                                                | 1                  | Reviewer                         |
 | 20    | PLOS ONE (Public Library of Science)                                                        | 1                 | Reviewer                          |
 | 21    | Journal of Contingencies and Crisis Management                                                | 1                 | Reviewer                          |
