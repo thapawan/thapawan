@@ -30,7 +30,7 @@
 | 23   | Frontiers In Forests And Global Change                                             | 1                 | Reviewer                          |
 | 24   | Earth Surface Processes and Landforms                                            | 1                 | Reviewer                          |
 | 25   | Water Resources Research                                           | 1                 | Reviewer                          |
-
+| 26   | International Journal of Remote Sensing                                          | 1                 | Reviewer                          |
 </details>
 
 ***
